@@ -14,6 +14,28 @@ html {
   scroll-behavior: smooth;
   scroll-padding: 82px;
 }
+.caption::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  width: 200px;
+  height: 4px;
+  background-color: #0078ff;
+  left: 50%;
+  transform: translate(-50%);
+}
+.contact .caption::after {
+  left: 0;
+  width: 150px;
+  background-color: #0078ff;
+  transform: translate(0%);
+}
+.about .caption::after {
+  left: 0;
+  width: 100px;
+  background-color: #0078ff;
+  transform: translate(5%);
+}
 /* home section */
 /* navbar */
 .nav-link {
@@ -194,12 +216,12 @@ html {
   background-attachment: fixed;
   min-height: 80vh;
 }
-.contact .inner .icon-edges{
+.contact .inner .icon-edges {
   width: 40px;
   height: 40px;
   border: 3px #0078ff solid;
 }
-.contact .inner .icon-edges:hover{
+.contact .inner .icon-edges:hover {
   border: 5px #83baf9 solid;
   background-color: #0078ff;
   color: white;
